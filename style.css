@@ -1,0 +1,196 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+.logo{
+    height: 90px;
+width: 100px;
+margin-top: 10px;
+    margin-left: 25px;
+
+}
+.maroon-box{
+
+    
+  /* width: 100%;         */
+  /* min-height: 100vh;   */
+
+margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    background-color: brown;
+    min-height: 950px;
+    position: relative;
+    margin-left: 32px;
+    /* overflow: hidden; */
+/* min-height: 100vh; */
+    clip-path: polygon(0 0, 100% 0, 100% 85%, 85% 100%, 0 100%);
+
+}
+
+
+
+.left-side{
+    margin-top: 210px ;
+    margin-left: 120px;
+}
+.left-side h1{
+        font-family: 'montserrat', sans-serif;
+            /* font-family: 'Bebas Neue', sans-serif; */
+
+letter-spacing: 1px;
+    color: white;
+    font-size: 70px;
+}   
+
+.pleft{
+    display: flex;
+    justify-content: center;
+    /* width: px; */
+     font-family: 'montserrat', sans-serif;
+align-items: center;
+    margin-top: -42px;
+   
+}
+.lefticon{
+    margin-top: 80px;
+}
+
+.pleft2{
+    display: flex;
+    /* justify-content: center; */
+    /* width: px; */
+     font-family: 'montserrat', sans-serif;
+align-items: center;
+    margin-top: -42px;
+   
+}
+.lefticon2{
+    margin-top: 80px;
+}
+.left-side h3{
+font-weight: bold;
+font-weight: 700;
+            font-family: 'montserrat', sans-serif;
+
+}
+.right-side{
+        display: flex;
+
+    gap: 10px;
+    flex-direction: column;
+    background: transparent;
+/* border: white; */
+/* margin-top: 50px;
+ */
+ padding-top: 70px;
+ padding-right: 100px;
+}
+#btn{
+    color: white;
+    background-color: transparent;
+    border: 2px solid white;
+    width: 500px;
+    height: 50px;
+}
+
+#btn2{
+      color: white;
+     background-color: transparent;
+    border: 2px solid white;
+    width: 500px;
+    height: 50px;
+    
+}
+
+#btn3{
+     background-color: transparent;
+    border: 2px solid white;
+    width: 500px;
+    height: 50px;
+}
+.mid-text h2{
+    color: black;
+    margin-top: 5px;
+                font-family: 'montserrat', sans-serif;
+font-weight: bold;
+}
+.mid-text {
+                font-family: 'montserrat', sans-serif;
+color: white;
+    /* background-color: aqua; */
+    /* margin-bottom: 2px; */
+    margin-top: 5px;
+    font-size: 10px;
+}
+.mid-text p{
+    margin-top: 4px;
+}
+.last5{
+    display: grid;
+    margin-top: 4px;
+    color: white;
+
+}
+
+.last5 textarea{
+    color: white;
+     background-color: transparent;
+    border: 2px solid white;
+width: 500px;
+    height: 50px;    margin-top: 5px;
+}
+.inner{
+    /* background: #000; */
+display: flex;
+justify-content: first;
+
+}
+#plus1{
+    margin-left: 129px;    
+}
+#plus2{
+    margin-left: 100px;    
+
+}#plus3{
+    margin-left: 85px;    
+}
+#plus4{
+    margin-left: 85px;    
+}
+#plus5{
+    margin-left: 85px;    
+}
+
+
+/* ion-icon{
+    padding-top: 5px;
+    color: black;
+    background-color: white;
+        border: 2px solid white;
+    width: 300px;
+    height: 20px;
+    text-align: center;
+
+} */
+ .lastbtn{
+    color: #4e4c4c;
+    width: 400px;
+    height: 45px;
+    margin-top: 20px;
+background: transparent;
+    background-color: #f7f5f5;
+        border: 2px solid white;
+font-weight: bold;
+            font-family: 'montserrat', sans-serif;
+    font-weight: 1000;
+
+ }
+/*     
+margin-top: 10px;
+    color: black;
+    background-color: white;
+        border: 2px solid white;
+    text-align: center;
+    font-weight: bold;
+/* padding-top: 10px; */
