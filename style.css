@@ -10,82 +10,66 @@ margin-top: 10px;
 
 }
 .maroon-box{
-
-    
-  /* width: 100%;         */
-  /* min-height: 100vh;   */
-
 margin-bottom: 10px;
     display: flex;
-    justify-content: space-between;
     background-color: #8B1A1A ;
     min-height: 950px;
     position: relative;
     margin-left: 32px;
-    /* overflow: hidden; */
-/* min-height: 100vh; */
+    overflow: hidden;
     clip-path: polygon(0 0, 100% 0, 100% 85%, 85% 100%, 0 100%);
-
 }
+.left-side{ 
 
-
-
-.left-side{
-    margin-top: 210px ;
+    margin-top: 245px ;
     margin-left: 120px;
+
 }
-.left-side h1{
-        font-family: 'montserrat', sans-serif;
-            /* font-family: 'Bebas Neue', sans-serif; */
-
+.left-side h1{ 
+font-family: 'montserrat', sans-serif;
 letter-spacing: 1px;
-    color: white;
-    font-size: 70px;
-}   
-
+color: white;
+font-size: 70px;
+margin: 0;
+}  
 .pleft{
     display: flex;
     justify-content: center;
-    /* width: px; */
-     font-family: 'montserrat', sans-serif;
-align-items: center;
-    margin-top: -42px;
-   
-}
-.lefticon{
-    margin-top: 80px;
+    align-items: center;
+    width: px;
+     font-family: 'montserrat', sans-serif;   
 }
 
+.lefticon{
+    margin-top: 70px;
+    margin-right: 90px;
+}
 .pleft2{
     display: flex;
-    /* justify-content: center; */
-    /* width: px; */
+    width: px;
      font-family: 'montserrat', sans-serif;
 align-items: center;
-    margin-top: -42px;
-   
 }
 .lefticon2{
-    margin-top: 80px;
+    margin-left: 100px;
+    margin-top: 20px;
 }
+
 .left-side h3{
 font-weight: bold;
 font-weight: 700;
-            font-family: 'montserrat', sans-serif;
-
+ font-family: 'montserrat', sans-serif; 
 }
 .right-side{
-        display: flex;
-
+    display: flex;
     gap: 10px;
     flex-direction: column;
     background: transparent;
-/* border: white; */
-/* margin-top: 50px;
- */
- padding-top: 70px;
- padding-right: 100px;
-}
+border: white;
+padding-top: 50px;
+padding-left: 10px;
+margin-right: 145px;
+} 
 #btn{
     color: white;
     background-color: transparent;
@@ -93,16 +77,13 @@ font-weight: 700;
     width: 500px;
     height: 50px;
 }
-
 #btn2{
       color: white;
      background-color: transparent;
     border: 2px solid white;
     width: 500px;
-    height: 50px;
-    
+    height: 50px;  
 }
-
 #btn3{
      background-color: transparent;
     border: 2px solid white;
@@ -110,87 +91,128 @@ font-weight: 700;
     height: 50px;
 }
 .mid-text h2{
-    color: black;
-    margin-top: 5px;
-                font-family: 'montserrat', sans-serif;
+color: black;
+margin-top: 5px;
+ font-family: 'montserrat', sans-serif;
 font-weight: bold;
 }
 .mid-text {
-                font-family: 'montserrat', sans-serif;
+ font-family: 'montserrat', sans-serif;
 color: white;
-    /* background-color: aqua; */
-    /* margin-bottom: 2px; */
+    margin-bottom: 2px;
     margin-top: 5px;
-    font-size: 10px;
+    font-size: 15px;
 }
 .mid-text p{
     margin-top: 4px;
 }
 .last5{
-    display: grid;
     margin-top: 4px;
     color: white;
-
+}
+.award-item1{
+    display: flex;
+    flex-direction: row;
+    gap: 180px;
 }
 
+.inner{
+    display: flex;
+align-items: center;
+justify-content: center;
+}
+.inner input{
+    width: 10px;
+}
+#label{
+    font-size: 11px;
+}
 .last5 textarea{
     color: white;
      background-color: transparent;
     border: 2px solid white;
 width: 500px;
-    height: 50px;    margin-top: 5px;
+    height: 50px;
+        margin-top: 5px;
 }
-.inner{
-    /* background: #000; */
-display: flex;
-justify-content: first;
+.award-item2{
+    margin-top: 5px;
+    display: flex;
+    flex-direction: row;
+    gap: 160px;
+}
+.inner2{
+    display: flex;
+align-items: center;
+justify-content: center;
+}
+.inner2 input{
+    width: 10px;
+}
+#label2{
+        font-size: 11px;
 
 }
-#plus1{
-    margin-left: 129px;    
+.award-item3{
+    margin-top: 5px;
+  display: flex;
+    flex-direction: row;
+    gap: 145px;  
 }
-#plus2{
-    margin-left: 100px;    
-
-}#plus3{
-    margin-left: 85px;    
+.inner3{
+    display: flex;
+align-items: center;
+justify-content: center;
 }
-#plus4{
-    margin-left: 85px;    
+.inner3 input{
+    width: 10px;
 }
-#plus5{
-    margin-left: 85px;    
+#label3{
+        font-size: 11px;
 }
-
-
-/* ion-icon{
-    padding-top: 5px;
-    color: black;
-    background-color: white;
-        border: 2px solid white;
-    width: 300px;
-    height: 20px;
-    text-align: center;
-
-} */
+.award-item4{
+    margin-top: 5px;
+    display: flex;
+    flex-direction: row;
+    gap: 150px
+}
+.inner4{
+    display: flex;
+align-items: center;
+justify-content: center;
+}
+.inner4 input{
+    width: 10px;
+}
+#label4{
+        font-size: 11px;
+}
+.award-item5{
+    margin-top: 5px;
+    display: flex;
+    flex-direction: row;
+    gap: 155px;
+}
+.inner5{
+    display: flex;
+align-items: center;
+justify-content: center;
+}
+.inner5 input{
+    width: 10px;
+}
+#label5{
+        font-size: 11px;
+}
  .lastbtn{
     color: #4e4c4c;
     width: 400px;
     height: 45px;
-    margin-top: 20px;
+    margin-top: 26px;
 background: transparent;
     background-color: #f7f5f5;
         border: 2px solid white;
 font-weight: bold;
             font-family: 'montserrat', sans-serif;
-    font-weight: 1000;
-
- }
-/*     
-margin-top: 10px;
-    color: black;
-    background-color: white;
-        border: 2px solid white;
-    text-align: center;
-    font-weight: bold;
-/* padding-top: 10px; */
+    font-weight: 1000; 
+} 
